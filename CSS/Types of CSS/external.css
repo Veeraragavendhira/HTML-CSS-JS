@@ -1,0 +1,13 @@
+body{
+    background-color: bisque;
+    /* background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQ1mN1wJC7IGtMDqLJoTD7mcUhh9NLHpb2PuN3NFPvKRXcOelHh5nGMPm1hreRzIJ_izvSny-BdBaFmNF7CkCn7CbhWjBEjOeqmpxTQMT&s=10); */
+    background-image: url("https://picsum.photos/id/1025/600/400");
+}
+li{
+    background-color: blue;
+    color: bisque;
+}
+#external{
+    background-color: black;
+    color: yellow;
+}

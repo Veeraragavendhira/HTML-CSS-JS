@@ -1,0 +1,58 @@
+/* Universal Selector */
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+/* Element Selector */
+body {
+    background-color: #f2f2f2;
+    margin: 0;
+}
+/* ID Selector */
+#main-title {
+    color: white;
+    text-align: center;
+}
+/* Class Selector */
+.tagline {
+    color: yellow;
+    text-align: center;
+}
+/* Grouping Selector */
+h2, h3 {
+    color: blue;
+}
+/* Descendant Selector */
+.container p {
+    color: #555;
+}
+/* Child Selector */
+.container > h2 {
+    text-align: center;
+}
+/* Class Selector */
+.Packages {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border: 1px solid #ddd;
+}
+/* Attribute Selector */
+button[type="button"] {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+/* Element Selector */
+header {
+    background-color: #222;
+    padding: 20px;
+}
+/* Element Selector */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
